@@ -1,0 +1,98 @@
+{
+  "appTitle": "ระบบจัดการ Request",
+  "appSubtitle": "บริการห้องสมุดมหาวิทยาลัย",
+  "language": "ภาษา",
+  "switchToThai": "เปลี่ยนเป็นภาษาไทย",
+  "switchToEnglish": "Switch to English",
+  "toggleDarkMode": "เปลี่ยนเป็นโหมดมืด",
+  "toggleLightMode": "เปลี่ยนเป็นโหมดสว่าง",
+
+  "nav": {
+    "requestList": "รายการ Request",
+    "createRequest": "สร้าง Request ใหม่"
+  },
+
+  "list": {
+    "pageTitle": "รายการคำขอรับบริการ",
+    "addButton": "เพิ่ม Request",
+    "noData": "ไม่พบรายการ Request",
+    "loading": "กำลังโหลดข้อมูล...",
+    "total": "ทั้งหมด: {{count}} รายการ",
+    "rowsPerPage": "แถวต่อหน้า",
+    "of": "จาก"
+  },
+
+  "table": {
+    "id": "ลำดับ",
+    "title": "หัวข้อ",
+    "type": "ประเภทบริการ",
+    "requesterName": "ชื่อผู้ขอ",
+    "requesterEmail": "อีเมล",
+    "createdAt": "วันที่สร้าง",
+    "actions": "จัดการ"
+  },
+
+  "form": {
+    "createTitle": "สร้าง Request ใหม่",
+    "editTitle": "แก้ไข Request",
+    "title": "หัวข้อ",
+    "titlePlaceholder": "กรอกหัวข้อคำขอ",
+    "type": "ประเภทบริการ",
+    "typePlaceholder": "เลือกประเภทบริการ",
+    "requesterName": "ชื่อผู้ขอ",
+    "requesterNamePlaceholder": "กรอกชื่อ-นามสกุล",
+    "requesterEmail": "อีเมล",
+    "requesterEmailPlaceholder": "กรอกที่อยู่อีเมล",
+    "description": "รายละเอียด",
+    "descriptionPlaceholder": "กรอกรายละเอียดคำขอรับบริการ",
+    "submitCreate": "สร้าง Request",
+    "submitUpdate": "บันทึกการแก้ไข",
+    "cancel": "ยกเลิก",
+    "delete": "ลบ",
+    "saving": "กำลังบันทึก...",
+    "deleting": "กำลังลบ..."
+  },
+
+  "requestTypes": {
+    "findFulltext": "บริการ Find Fulltext 4U",
+    "iThenticate": "บริการตรวจการคัดลอกผลงาน (iThenticate)",
+    "bookDelivery": "บริการนำส่งหนังสือ (Book Delivery)"
+  },
+
+  "dialog": {
+    "deleteTitle": "ยืนยันการลบ",
+    "deleteMessage": "คุณแน่ใจหรือไม่ว่าต้องการลบ Request นี้? การดำเนินการนี้ไม่สามารถย้อนกลับได้",
+    "confirm": "ยืนยันการลบ",
+    "cancel": "ยกเลิก"
+  },
+
+  "validation": {
+    "titleRequired": "กรุณากรอกหัวข้อ",
+    "titleTooLong": "หัวข้อต้องไม่เกิน 255 ตัวอักษร",
+    "typeRequired": "กรุณาเลือกประเภทบริการ",
+    "requesterNameRequired": "กรุณากรอกชื่อผู้ขอ",
+    "requesterNameTooLong": "ชื่อต้องไม่เกิน 255 ตัวอักษร",
+    "emailRequired": "กรุณากรอกอีเมล",
+    "emailInvalid": "กรุณากรอกอีเมลที่ถูกต้อง",
+    "emailTooLong": "อีเมลต้องไม่เกิน 255 ตัวอักษร",
+    "descriptionRequired": "กรุณากรอกรายละเอียด"
+  },
+
+  "snackbar": {
+    "createSuccess": "สร้าง Request สำเร็จ",
+    "createError": "ไม่สามารถสร้าง Request ได้",
+    "updateSuccess": "แก้ไข Request สำเร็จ",
+    "updateError": "ไม่สามารถแก้ไข Request ได้",
+    "deleteSuccess": "ลบ Request สำเร็จ",
+    "deleteError": "ไม่สามารถลบ Request ได้",
+    "loadError": "ไม่สามารถโหลดข้อมูล Request ได้"
+  },
+
+  "common": {
+    "edit": "แก้ไข",
+    "back": "กลับ",
+    "loading": "กำลังโหลด...",
+    "error": "เกิดข้อผิดพลาด",
+    "retry": "ลองใหม่"
+  }
+}

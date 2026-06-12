@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Request {
+  id              Int       @id @default(autoincrement())
+  title           String    @db.VarChar(255)
+  type            String    @db.VarChar(100)
+  requester_name  String    @db.VarChar(255)
+  requester_email String    @db.VarChar(255)
+  description     String    @db.Text
+  created_at      DateTime  @default(now())
+  deleted_at      DateTime?
+
+  @@map("requests")
+}

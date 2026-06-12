@@ -1,0 +1,98 @@
+{
+  "appTitle": "Request Management System",
+  "appSubtitle": "University Library Service",
+  "language": "Language",
+  "switchToThai": "Switch to Thai",
+  "switchToEnglish": "Switch to English",
+  "toggleDarkMode": "Toggle dark mode",
+  "toggleLightMode": "Toggle light mode",
+
+  "nav": {
+    "requestList": "Request List",
+    "createRequest": "Create Request"
+  },
+
+  "list": {
+    "pageTitle": "Service Requests",
+    "addButton": "Add Request",
+    "noData": "No requests found",
+    "loading": "Loading requests...",
+    "total": "Total: {{count}} requests",
+    "rowsPerPage": "Rows per page",
+    "of": "of"
+  },
+
+  "table": {
+    "id": "ID",
+    "title": "Title",
+    "type": "Service Type",
+    "requesterName": "Requester Name",
+    "requesterEmail": "Email",
+    "createdAt": "Created At",
+    "actions": "Actions"
+  },
+
+  "form": {
+    "createTitle": "Create New Request",
+    "editTitle": "Edit Request",
+    "title": "Title",
+    "titlePlaceholder": "Enter request title",
+    "type": "Service Type",
+    "typePlaceholder": "Select service type",
+    "requesterName": "Requester Name",
+    "requesterNamePlaceholder": "Enter your full name",
+    "requesterEmail": "Email Address",
+    "requesterEmailPlaceholder": "Enter your email address",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter detailed description of your request",
+    "submitCreate": "Create Request",
+    "submitUpdate": "Save Changes",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "saving": "Saving...",
+    "deleting": "Deleting..."
+  },
+
+  "requestTypes": {
+    "findFulltext": "Find Fulltext 4U Service",
+    "iThenticate": "Plagiarism Check Service (iThenticate)",
+    "bookDelivery": "Book Delivery Service"
+  },
+
+  "dialog": {
+    "deleteTitle": "Confirm Delete",
+    "deleteMessage": "Are you sure you want to delete this request? This action cannot be undone.",
+    "confirm": "Confirm Delete",
+    "cancel": "Cancel"
+  },
+
+  "validation": {
+    "titleRequired": "Title is required",
+    "titleTooLong": "Title must be at most 255 characters",
+    "typeRequired": "Please select a service type",
+    "requesterNameRequired": "Requester name is required",
+    "requesterNameTooLong": "Name must be at most 255 characters",
+    "emailRequired": "Email address is required",
+    "emailInvalid": "Please enter a valid email address",
+    "emailTooLong": "Email must be at most 255 characters",
+    "descriptionRequired": "Description is required"
+  },
+
+  "snackbar": {
+    "createSuccess": "Request created successfully",
+    "createError": "Failed to create request",
+    "updateSuccess": "Request updated successfully",
+    "updateError": "Failed to update request",
+    "deleteSuccess": "Request deleted successfully",
+    "deleteError": "Failed to delete request",
+    "loadError": "Failed to load request data"
+  },
+
+  "common": {
+    "edit": "Edit",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry"
+  }
+}
