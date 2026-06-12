@@ -1,27 +1,20 @@
-# Stage 1: Build
-FROM node:20-alpine AS builder
+# Build stage
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
 
-WORKDIR /app
-
-COPY package*.json ./
-RUN npm ci
+COPY RequestManagement.API.csproj .
+RUN dotnet restore
 
 COPY . .
-RUN npx prisma generate
-RUN npm run build
+RUN dotnet publish -c Release -o /app/publish --no-restore
 
-# Stage 2: Production
-FROM node:20-alpine AS production
-
+# Runtime stage
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
-
-COPY package*.json ./
-RUN npm ci --omit=dev
-
-COPY --from=builder /app/dist ./dist
-COPY --from=builder /app/node_modules/.prisma ./node_modules/.prisma
-COPY prisma ./prisma
+COPY --from=build /app/publish .
 
 EXPOSE 3001
+ENV ASPNETCORE_URLS=http://+:3001
+ENV ASPNETCORE_ENVIRONMENT=Production
 
-CMD ["sh", "-c", "npx prisma migrate deploy && node dist/main"]
+ENTRYPOINT ["dotnet", "RequestManagement.API.dll"]
